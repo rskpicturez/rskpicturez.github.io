@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Raj SK Kaushal · Option 4</title>
+<meta name="claude:search" content="Design option 4 of a personal landing page for a Mumbai producer, director and showrunner: Hollywood one-sheet style with a widescreen letterbox hero, gold billing-block type and a filmography of framed poster cards.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cinzel:wght@500;700&family=Oswald:wght@300;400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f2ede3;--bg2:#e7e0d2;--ink:#14110c;--soft:#5e5649;--line:#cfc4af;--gold:#8f6b1f;--goldhi:#b38a32;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#060606;--bg2:#101010;--ink:#f3efe6;--soft:#a39d90;--line:#262320;--gold:#c9a54a;--goldhi:#f1d488;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#060606;--bg2:#101010;--ink:#f3efe6;--soft:#a39d90;--line:#262320;--gold:#c9a54a;--goldhi:#f1d488;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.6 Inter,system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 16px}
+@media(min-width:720px){.wrap{padding:0 40px}}
+.gold{background:linear-gradient(180deg,var(--goldhi),var(--gold) 60%,var(--goldhi));-webkit-background-clip:text;background-clip:text;color:transparent}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:54px;gap:14px}
+nav .mark{font-family:Cinzel,serif;font-weight:700;letter-spacing:.3em;font-size:13px;text-decoration:none}
+nav .links{display:flex;gap:20px;overflow-x:auto;font-family:Oswald,sans-serif;font-size:13px;letter-spacing:.2em;text-transform:uppercase}
+nav .links a{text-decoration:none;color:var(--soft);white-space:nowrap}
+.screen{position:relative;background:#000;color:#f3efe6;overflow:hidden}
+.screen::before,.screen::after{content:"";position:absolute;left:0;right:0;height:22px;background:#000;z-index:2}
+.screen::before{top:0}.screen::after{bottom:0}
+.scene{display:grid;min-height:min(86vh,760px);position:relative}
+@media(min-width:900px){.scene{grid-template-columns:1fr 1fr}}
+.scene .ph{position:relative;min-height:380px;order:-1}
+@media(min-width:900px){.scene .ph{order:2}}
+.scene .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.scene .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#000 0%,transparent 45%),linear-gradient(90deg,#000 0%,transparent 40%)}
+@media(max-width:899px){.scene .ph::after{background:linear-gradient(0deg,#000 0%,transparent 60%)}}
+.scene .tx{position:relative;z-index:1;display:flex;flex-direction:column;justify-content:center;padding:40px 16px 56px}
+@media(min-width:720px){.scene .tx{padding:64px 40px 64px max(40px,calc((100vw - 1240px)/2 + 40px))}}
+.pre{font-family:Cinzel,serif;font-size:13px;letter-spacing:.42em;text-transform:uppercase;color:#c9a54a}
+.scene h1{font-family:"Bebas Neue",sans-serif;font-weight:400;font-size:clamp(76px,12vw,168px);line-height:.84;letter-spacing:.02em;margin:18px 0 16px}
+.scene h1 span{display:block;background:linear-gradient(180deg,#f8e3a3,#c9a54a 55%,#8a6418);-webkit-background-clip:text;background-clip:text;color:transparent}
+.scene .tagline{font-family:Oswald,sans-serif;font-weight:300;font-size:clamp(19px,2vw,24px);letter-spacing:.04em;max-width:30ch;color:#e9e3d6}
+.scene .sub{margin-top:14px;color:#b9b2a4;max-width:52ch;font-size:15px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{font-family:Oswald,sans-serif;letter-spacing:.2em;text-transform:uppercase;font-size:14px;padding:13px 22px;text-decoration:none;border:1px solid #c9a54a;color:#f3efe6}
+.btn.fill{background:#c9a54a;color:#0a0a0a}
+.billing{background:#000;color:#bdb6a8;text-align:center;padding:26px 16px 34px;font-family:Oswald,sans-serif;font-weight:300;text-transform:uppercase;letter-spacing:.06em;line-height:1.35;font-size:clamp(12px,1.4vw,15px);transform:scaleY(1.35);transform-origin:top}
+.billing b{font-weight:500;color:#f3efe6}
+.billing .big{display:block;font-size:1.5em;color:#f3efe6;letter-spacing:.12em}
+section{padding:80px 0}
+.eyebrow{font-family:Cinzel,serif;letter-spacing:.38em;text-transform:uppercase;font-size:12px;color:var(--gold)}
+h2{font-family:"Bebas Neue",sans-serif;font-weight:400;font-size:clamp(48px,7vw,92px);line-height:.9;letter-spacing:.02em;margin-top:10px}
+.lead{color:var(--soft);max-width:56ch;margin-top:12px}
+.marquee{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:40px}
+.marquee div{background:var(--bg);padding:26px 22px;text-align:center}
+.marquee strong{display:block;font-family:"Bebas Neue",sans-serif;font-size:64px;line-height:1;font-weight:400}
+.marquee span{font-family:Oswald,sans-serif;font-weight:300;letter-spacing:.06em;color:var(--soft);font-size:15px}
+.subh{font-family:Oswald,sans-serif;letter-spacing:.3em;text-transform:uppercase;font-size:14px;color:var(--gold);margin:46px 0 16px;display:flex;align-items:center;gap:14px}
+.subh::after{content:"";flex:1;height:1px;background:var(--line)}
+.sheets{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:18px}
+.sheet{background:var(--bg2);border:1px solid var(--line);padding:8px;display:flex;flex-direction:column}
+.sheet .key{aspect-ratio:27/40;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding:16px;color:#f3efe6;background:radial-gradient(120% 80% at 50% 10%,var(--b) 0%,var(--a) 45%,#000 100%)}
+.sheet .key::before{content:"";position:absolute;inset:10px;border:1px solid rgba(241,212,136,.45)}
+.sheet .key small{position:relative;font-family:Oswald,sans-serif;letter-spacing:.3em;text-transform:uppercase;font-size:11px;color:#f1d488}
+.sheet .key h3{position:relative;font-family:"Bebas Neue",sans-serif;font-weight:400;font-size:clamp(30px,2.6vw,38px);line-height:.92;letter-spacing:.02em;margin-top:6px}
+.sheet .key img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.sheet .key img.fit{object-fit:contain;background:#000}
+.sheet .key.has small,.sheet .key.has h3{display:none}
+.sheet .key::before{z-index:1}
+#ks .sheet .key,#kr .sheet .key{aspect-ratio:16/9}
+.sheet .bb{padding:12px 6px 6px;font-family:Oswald,sans-serif;font-weight:300;font-size:14px;line-height:1.35;letter-spacing:.02em}
+.sheet .bb b{display:block;font-weight:500;color:var(--ink)}
+.sheet .bb span{color:var(--soft);text-transform:uppercase;letter-spacing:.08em;font-size:12px}
+.reel{border-top:1px solid var(--line);margin-top:40px}
+.reel div{display:grid;grid-template-columns:150px 1fr;gap:20px;padding:24px 0;border-bottom:1px solid var(--line)}
+.reel .y{font-family:"Bebas Neue",sans-serif;font-size:30px;line-height:1;color:var(--gold)}
+.reel h3{font-family:Oswald,sans-serif;font-weight:500;font-size:20px;letter-spacing:.02em}
+.reel p{color:var(--soft);font-size:15px;margin-top:4px;max-width:66ch}
+@media(max-width:560px){.reel div{grid-template-columns:1fr;gap:4px}}
+.fyc{text-align:center;border:1px solid var(--line);padding:48px 20px;margin-top:10px}
+.fyc .q{font-family:Oswald,sans-serif;font-weight:300;font-size:clamp(22px,2.6vw,32px);line-height:1.35;max-width:36ch;margin:16px auto 0}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:22px;padding:0;list-style:none}
+.chips li{font-family:Oswald,sans-serif;letter-spacing:.16em;text-transform:uppercase;font-size:13px;border:1px solid var(--gold);color:var(--gold);padding:7px 14px}
+.early{list-style:none;padding:0;display:grid;gap:0;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:30px;border-top:1px solid var(--line)}
+.early li{padding:16px 16px 16px 0;border-bottom:1px solid var(--line);font-size:15px}
+.early b{display:block;font-family:Oswald,sans-serif;font-weight:500;letter-spacing:.1em;text-transform:uppercase;font-size:14px;color:var(--gold)}
+.early span{color:var(--soft)}
+.end{background:#000;color:#f3efe6;text-align:center;padding:90px 16px 70px}
+.end h2{font-size:clamp(56px,9vw,120px)}
+.end .cl{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:30px}
+.end a{font-family:Oswald,sans-serif;letter-spacing:.12em;text-decoration:none;border:1px solid #3a352c;padding:14px 20px;font-size:15px;overflow-wrap:anywhere}
+.end a.fill{background:#c9a54a;color:#0a0a0a;border-color:#c9a54a}
+.end small{display:block;margin-top:44px;font-family:Cinzel,serif;letter-spacing:.3em;font-size:11px;color:#8d8678;text-transform:uppercase}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a class="mark" href="#top">RSK</a><div class="links"><a href="#work">Filmography</a><a href="#katharsis">Katharsis</a><a href="#career">Career</a><a href="#open">Open to</a><a href="#contact">Contact</a></div></div></nav>
+<header id="top" class="screen">
+<div class="scene">
+<div class="tx">
+<p class="pre">Producer · Director · Showrunner · Content Leader</p>
+<h1>Raj SK<span>Kaushal</span></h1>
+<p class="tagline">I build shows, and the teams and slates behind them, from writers' room to streaming launch.</p>
+<p class="sub">A career across theatre, radio, television and OTT. I have run programming for Zee's channels across the Americas, launched Z5's first slate of Hindi micro-dramas and limited series, and today I run Katharsis, an AI-driven film, music and kids network under RSK Picturez in Mumbai.</p>
+<div class="btns"><a class="btn fill" href="#contact">Get in touch</a><a class="btn" href="#work">Filmography</a></div>
+</div>
+<div class="ph"><img src="raj.jpg" alt="Portrait of Raj SK Kaushal in a grey blazer and dark glasses" width="900" height="1200"></div>
+</div>
+</header>
+<div class="billing" aria-label="Networks and platforms worked with"><span class="big">Raj SK Kaushal</span>worked with <b>Z5</b> · <b>Zee Entertainment</b> · <b>Sony SAB</b> · <b>Star One</b> · <b>MTV</b> · <b>Times FM</b> · founder <b>Katharsis</b> · <b>RSK Picturez</b> · Mumbai · working worldwide</div>
+
+<section><div class="wrap">
+<p class="eyebrow">The headline numbers</p>
+<div class="marquee">
+<div><strong class="gold">35+</strong><span>Zee channels in the Americas under my programming</span></div>
+<div><strong class="gold">First</strong><span>Z5 slate of Hindi micro-dramas and limited series</span></div>
+<div><strong class="gold">4</strong><span>Katharsis channels: Studio, Records, Kids and FM</span></div>
+<div><strong class="gold">7</strong><span>Places open to work: Mumbai, Remote, UK, US, Singapore, Canada, Europe</span></div>
+</div>
+</div></section>
+
+<section id="work" style="padding-top:20px"><div class="wrap">
+<p class="eyebrow">Selected work</p>
+<h2>Filmography</h2>
+<p class="lead">Series and films I've led, developed, written or advised on.</p>
+<p class="subh">Industry</p>
+<div class="sheets" id="ind"></div>
+<p style="font-size:14px;color:var(--soft);margin-top:16px">Older credits may list me as Raaj S Kaushal or Rajesh Kaushal. Full list on <a href="https://www.imdb.com/name/nm4432972/">IMDb</a>.</p>
+</div></section>
+
+<section id="katharsis" style="padding-top:20px"><div class="wrap">
+<p class="eyebrow">My vision, my network</p>
+<h2>Katharsis</h2>
+<p class="lead">Under RSK Picturez I run Katharsis, a network that makes films, songs and kids' stories with AI tools and a filmmaker's discipline.</p>
+<p class="subh">K Studio</p>
+<div class="sheets" id="ks"></div>
+<p class="subh">K Records</p>
+<div class="sheets" id="kr"></div>
+</div></section>
+
+<section id="career" style="padding-top:20px"><div class="wrap">
+<p class="eyebrow">From performer to programmer to founder</p>
+<h2>The Career</h2>
+<div class="reel" id="tl"></div>
+</div></section>
+
+<section id="open" style="padding-top:20px"><div class="wrap">
+<div class="fyc">
+<p class="eyebrow">What I'm open to</p>
+<p class="q">Film, OTT, TV and Audio Production and Creation. IP Generation. Consultancy on Projects and Partnerships for the Film, OTT, TV and Audio industries.</p>
+<ul class="chips"><li>Production and Creation</li><li>IP Generation</li><li>Project Consultancy</li><li>Partnerships</li></ul>
+<ul class="chips"><li>Mumbai</li><li>Remote</li><li>UK</li><li>US</li><li>Singapore</li><li>Canada</li><li>Europe</li></ul>
+</div>
+<p class="subh">Where it started</p>
+<ul class="early" id="st"></ul>
+</div></section>
+
+<footer class="end" id="contact">
+<p class="pre">Coming soon to your slate</p>
+<h2>Let's make something</h2>
+<p style="color:#b9b2a4;margin-top:12px">For roles, pitches, co-productions or a conversation about content and AI.</p>
+<div class="cl">
+<a class="fill" href="mailto:raj@rskpicturez.com">raj@rskpicturez.com</a>
+<a href="https://www.linkedin.com/in/raj-sk-kaushal/">LinkedIn</a>
+<a href="https://www.imdb.com/name/nm4432972/">IMDb</a>
+</div>
+<small>Raj SK Kaushal · Founder and CEO, Katharsis Studio &amp; Records · RSK Picturez · Mumbai</small>
+</footer>
+<script>
+{
+const work=[
+ ["Ek Farzi Love Story","Series","Showrunner","Dice Media · For Amazon Prime Video","#7a1426","#e2486a"],
+ ["200 Halla Ho","Feature Film","Senior Creative Producer, Showrunner, Dialogue Writer","Saregama Yoodlee Films · For Z5","#1c2a3a","#d24b3c"],
+ ["Bakaiti","Limited Series · Season 1","Creative Director and Creative Development","Z5","#3b5a2a","#e7b13b"],
+ ["Chhal Kapat: The Deception","Limited Series","Creative Director and Creative Development","Z5","#241a3e","#8a6cf0"],
+ ["Teen Yaar Twisted Pyaar","Micro Drama","Creative Director and Creative Development","Z5","#0d4f57","#ff7b9c"],
+ ["Rickshaw Romeo","Micro Drama","Creative Director and Creative Development","Z5","#5a2b0e","#ffb347"],
+ ["Shabad – Reet aur Riwaaz","Limited Series","Creative Development","Z5","#4a1d0a","#f2a65a"],
+ ["Woh Laut Aaya","Micro Drama","Creative Development","Bullet","#10202a","#7fd1c7"],
+ ["Collar Bomb","Feature Film","Creative Consultant","Saregama Yoodlee Films · For JioStar","#151515","#e23b2e"],
+ ["Comedy Couple","Feature Film","Creative Consultant","Saregama Yoodlee Films · For Z5","#2e1747","#ffd23f"],
+ ["99.9 FM","Feature Film","Executive Producer","Theatrical","#0b3a5c","#39c7d6"],
+ ["Happy Go Lucky","TV Series","Chief Assistant Director","Star One","#5b1a4f","#ff9fd1"],
+ ["Pyaar Vyaar and All That","TV Series","Story, Screenplay, Dialogue Writer","MTV","#132a5e","#ff5d73"]
+];
+const kw=[
+ ["Katharsis Retold","Short Film IP","Writer, Producer, Director, Editor","K Studio","#1f2f55","#6f9cf0"],
+ ["Be Your Own Lamp: Stories of the Buddha","Short Film IP","Writer, Producer, Director, Editor","K Studio","#5a3a10","#f0b04a"],
+ ["Apna Deepak Khud Bano: Buddha ki Kathayein","Short Film IP · Hindi","Writer, Producer, Director, Editor","K Studio","#6b2a0a","#ffc46b"],
+ ["Do Misre","Poetry Short Series IP","Writer, Producer, Director, Editor","K Studio","#3d1f4f","#c07ae0"],
+ ["The Last Mango Tree","Short Film","Writer, Producer, Director, Editor","K Studio","#2f4a1c","#b8d65a"],
+ ["Ram Katha Trilogy","Bhajans","Creator, Producer, Music Director","K Records","#6a1d0e","#f2783c"],
+ ["Khidkiyan Kholo","Independent Track","Creator, Producer, Music Director","K Records","#0f3d3d","#4fd1c5"],
+ ["Thodi Si Saans","Theme Song from The Silence Room","Creator, Producer, Music Director","K Records","#4a1030","#e8609a"],
+ ["You've Heard This One Before","Theme Song from the Katharsis Retold Series","Creator, Producer, Music Director","K Records","#2b2b44","#9a9af0"],
+ ["Main Chhaon Banunga","Theme Song from The Last Mango Tree","Creator, Producer, Music Director","K Records","#2b3a12","#a6c94a"]
+];
+const tl=[
+ ["2026","Founder and CEO: Katharsis Network","Studio, Records, Kids and FM verticals. Writer, Producer, Director and Editor on the films; Creator, Producer and Music Director on the songs."],
+ ["2025","Series Head, Hindi Originals · Z5","Launched Z5's first slate of micro-dramas and limited series, including Bakaiti S1 and Chhal Kapat, and creative directed the development pipeline for every format, mega series included."],
+ ["2024","Showrunner and Creative Development Head · Zee Studios","Mini series for Z5 and Zee TV."],
+ ["2024","Showrunner · Dice Media","Ek Farzi Love Story."],
+ ["2022","Senior Creative Director · Neela Films","Taarak Mehta Ka Ooltah Chashma."],
+ ["2021–2022","Creative Director and Vertical Head, Original Series · ALT Balaji",""],
+ ["2020–2021","Showrunner · Saregama Yoodlee Films","200 Halla Ho for Z5, and creative consultant on Collar Bomb and Comedy Couple."],
+ ["Since 2017","Founder · RSK Picturez","Purani Kothi, Coffin and Punch Beat in pre-production with ALT Balaji, a Star Plus pilot and an MX Player biopic series."],
+ ["2015–2017","Head of Programming, Americas · Zee Entertainment, New York","Ran programming for the Zee network's 35+ channels across the Americas."],
+ ["2012–2015","Creative Director, Zee International · Mumbai","Led ROOTZ, Zee's proposed global documentary channel."],
+ ["2009–2012","Senior Executive Producer, Sony SAB",""],
+ ["Before that","Writer, director and producer","Story writer on Tumhari Disha, chief assistant director on Happy Go Lucky for Star One, writer on Pyaar Vyaar and All That for MTV, executive producer on the film 99.9 FM."]
+];
+const st=[
+ ["Theatre, Delhi","Mangta Hai Now with TAG, Fame, West Side Story, Jesus Christ Superstar, Mahatma v Gandhi, Salesman Ramlal"],
+ ["Radio","Radio jockey on Times FM"],
+ ["Ad films","Nescafé and Surf Excel"],
+ ["Television acting","Babul Ki Duwayen Leti Jai, Rishtey and Banegi Apni Baat on Zee TV, Daaman on Sahara TV, Shh Koi Hai on Star"]
+];
+const P={'200 Halla Ho':['200-halla-ho',0],'Chhal Kapat: The Deception':['chhal-kapat',0],'Collar Bomb':['collar-bomb',0],'Comedy Couple':['comedy-couple',1],'99.9 FM':['99-9-fm',1],'Ek Farzi Love Story':['efls',0],'Bakaiti':['bakaiti',0],'Shabad – Reet aur Riwaaz':['shabad',0],'Teen Yaar Twisted Pyaar':['teen-yaar',0],'Rickshaw Romeo':['rickshaw-romeo',0],'Woh Laut Aaya':['woh-laut-aaya',0],'Katharsis Retold':['retold',1],'Be Your Own Lamp: Stories of the Buddha':['byol',0],'Apna Deepak Khud Bano: Buddha ki Kathayein':['apna-deepak',0],'Do Misre':['domisre',0],'The Last Mango Tree':['last-mango-tree',0],'Ram Katha Trilogy':['ramkatha',0],'Khidkiyan Kholo':['khidkiyan',0],'Main Chhaon Banunga':['main-chhaon',1],'Happy Go Lucky':['happy-go-lucky',0,1],'Pyaar Vyaar and All That':['pyaar-vyaar',0,1]};
+const sheet=w=>`<article class="sheet"><div class="key${P[w[0]]?' has':''}" style="--a:${w[4]};--b:${w[5]}">${P[w[0]]?`<img src="posters/${P[w[0]][0]}.jpg" alt="${w[0]} ${P[w[0]][2]?'designed artwork (not the official poster)':'official poster'}" loading="lazy"${P[w[0]][1]?' class="fit"':''}>`:''}<small>${w[1]}</small><h3>${w[0]}</h3></div><div class="bb"><b>${w[2]}</b><span>${w[3]}</span></div></article>`;
+document.getElementById('ind').innerHTML=work.map(sheet).join('');
+document.getElementById('ks').innerHTML=kw.filter(w=>w[3]==='K Studio').map(sheet).join('');
+document.getElementById('kr').innerHTML=kw.filter(w=>w[3]==='K Records').map(sheet).join('');
+document.getElementById('tl').innerHTML=tl.map(t=>`<div><span class="y">${t[0]}</span><div><h3>${t[1]}</h3>${t[2]?`<p>${t[2]}</p>`:''}</div></div>`).join('');
+document.getElementById('st').innerHTML=st.map(s=>`<li><b>${s[0]}</b><span>${s[1]}</span></li>`).join('');
+}
+</script>
+</body>
+</html>
